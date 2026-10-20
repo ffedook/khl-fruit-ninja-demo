@@ -1,0 +1,268 @@
+{
+  "frames": {
+    "tap-puck1.png": {
+      "frame": {
+        "x": 1,
+        "y": 1,
+        "w": 301,
+        "h": 115
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 301,
+        "h": 115
+      },
+      "sourceSize": {
+        "w": 301,
+        "h": 115
+      }
+    },
+    "tap-puck10.png": {
+      "frame": {
+        "x": 304,
+        "y": 1,
+        "w": 301,
+        "h": 115
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 301,
+        "h": 115
+      },
+      "sourceSize": {
+        "w": 301,
+        "h": 115
+      }
+    },
+    "tap-puck11.png": {
+      "frame": {
+        "x": 1,
+        "y": 118,
+        "w": 301,
+        "h": 115
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 301,
+        "h": 115
+      },
+      "sourceSize": {
+        "w": 301,
+        "h": 115
+      }
+    },
+    "tap-puck12.png": {
+      "frame": {
+        "x": 304,
+        "y": 118,
+        "w": 301,
+        "h": 115
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 301,
+        "h": 115
+      },
+      "sourceSize": {
+        "w": 301,
+        "h": 115
+      }
+    },
+    "tap-puck2.png": {
+      "frame": {
+        "x": 1,
+        "y": 235,
+        "w": 301,
+        "h": 115
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 301,
+        "h": 115
+      },
+      "sourceSize": {
+        "w": 301,
+        "h": 115
+      }
+    },
+    "tap-puck3.png": {
+      "frame": {
+        "x": 304,
+        "y": 235,
+        "w": 301,
+        "h": 115
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 301,
+        "h": 115
+      },
+      "sourceSize": {
+        "w": 301,
+        "h": 115
+      }
+    },
+    "tap-puck4.png": {
+      "frame": {
+        "x": 1,
+        "y": 352,
+        "w": 301,
+        "h": 115
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 301,
+        "h": 115
+      },
+      "sourceSize": {
+        "w": 301,
+        "h": 115
+      }
+    },
+    "tap-puck5.png": {
+      "frame": {
+        "x": 304,
+        "y": 352,
+        "w": 301,
+        "h": 115
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 301,
+        "h": 115
+      },
+      "sourceSize": {
+        "w": 301,
+        "h": 115
+      }
+    },
+    "tap-puck6.png": {
+      "frame": {
+        "x": 1,
+        "y": 469,
+        "w": 301,
+        "h": 115
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 301,
+        "h": 115
+      },
+      "sourceSize": {
+        "w": 301,
+        "h": 115
+      }
+    },
+    "tap-puck7.png": {
+      "frame": {
+        "x": 304,
+        "y": 469,
+        "w": 301,
+        "h": 115
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 301,
+        "h": 115
+      },
+      "sourceSize": {
+        "w": 301,
+        "h": 115
+      }
+    },
+    "tap-puck8.png": {
+      "frame": {
+        "x": 607,
+        "y": 1,
+        "w": 301,
+        "h": 115
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 301,
+        "h": 115
+      },
+      "sourceSize": {
+        "w": 301,
+        "h": 115
+      }
+    },
+    "tap-puck9.png": {
+      "frame": {
+        "x": 607,
+        "y": 118,
+        "w": 301,
+        "h": 115
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 301,
+        "h": 115
+      },
+      "sourceSize": {
+        "w": 301,
+        "h": 115
+      }
+    }
+  },
+  "animations": {
+    "default": [
+      "tap-puck1.png",
+      "tap-puck2.png",
+      "tap-puck3.png",
+      "tap-puck4.png",
+      "tap-puck5.png",
+      "tap-puck6.png",
+      "tap-puck7.png",
+      "tap-puck8.png",
+      "tap-puck9.png"
+    ]
+  },
+  "meta": {
+    "app": "http://www.codeandweb.com/texturepacker",
+    "version": "1.0",
+    "image": "tap-puck.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 909,
+      "h": 585
+    },
+    "scale": "1"
+  }
+}

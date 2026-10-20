@@ -1,0 +1,187 @@
+{
+  "frames": {
+    "tap-snowflake1.png": {
+      "frame": {
+        "x": 1,
+        "y": 1,
+        "w": 371,
+        "h": 355
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 371,
+        "h": 355
+      },
+      "sourceSize": {
+        "w": 371,
+        "h": 355
+      }
+    },
+    "tap-snowflake2.png": {
+      "frame": {
+        "x": 374,
+        "y": 1,
+        "w": 371,
+        "h": 355
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 371,
+        "h": 355
+      },
+      "sourceSize": {
+        "w": 371,
+        "h": 355
+      }
+    },
+    "tap-snowflake3.png": {
+      "frame": {
+        "x": 1,
+        "y": 358,
+        "w": 371,
+        "h": 355
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 371,
+        "h": 355
+      },
+      "sourceSize": {
+        "w": 371,
+        "h": 355
+      }
+    },
+    "tap-snowflake4.png": {
+      "frame": {
+        "x": 374,
+        "y": 358,
+        "w": 371,
+        "h": 355
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 371,
+        "h": 355
+      },
+      "sourceSize": {
+        "w": 371,
+        "h": 355
+      }
+    },
+    "tap-snowflake5.png": {
+      "frame": {
+        "x": 747,
+        "y": 1,
+        "w": 371,
+        "h": 355
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 371,
+        "h": 355
+      },
+      "sourceSize": {
+        "w": 371,
+        "h": 355
+      }
+    },
+    "tap-snowflake6.png": {
+      "frame": {
+        "x": 747,
+        "y": 358,
+        "w": 371,
+        "h": 355
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 371,
+        "h": 355
+      },
+      "sourceSize": {
+        "w": 371,
+        "h": 355
+      }
+    },
+    "tap-snowflake7.png": {
+      "frame": {
+        "x": 1,
+        "y": 715,
+        "w": 371,
+        "h": 355
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 371,
+        "h": 355
+      },
+      "sourceSize": {
+        "w": 371,
+        "h": 355
+      }
+    },
+    "tap-snowflake8.png": {
+      "frame": {
+        "x": 374,
+        "y": 715,
+        "w": 371,
+        "h": 355
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 371,
+        "h": 355
+      },
+      "sourceSize": {
+        "w": 371,
+        "h": 355
+      }
+    }
+  },
+  "animations": {
+    "default": [
+      "tap-snowflake1.png",
+      "tap-snowflake2.png",
+      "tap-snowflake3.png",
+      "tap-snowflake4.png",
+      "tap-snowflake5.png",
+      "tap-snowflake6.png",
+      "tap-snowflake7.png",
+      "tap-snowflake8.png"
+    ]
+  },
+  "meta": {
+    "app": "http://www.codeandweb.com/texturepacker",
+    "version": "1.0",
+    "image": "tap-snowflake.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1119,
+      "h": 1071
+    },
+    "scale": "1"
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "frames": {
+    "tap-tnt1.png": {
+      "frame": {
+        "x": 1,
+        "y": 1,
+        "w": 222,
+        "h": 222
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 222,
+        "h": 222
+      },
+      "sourceSize": {
+        "w": 222,
+        "h": 222
+      }
+    },
+    "tap-tnt2.png": {
+      "frame": {
+        "x": 225,
+        "y": 1,
+        "w": 222,
+        "h": 222
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 222,
+        "h": 222
+      },
+      "sourceSize": {
+        "w": 222,
+        "h": 222
+      }
+    },
+    "tap-tnt3.png": {
+      "frame": {
+        "x": 1,
+        "y": 225,
+        "w": 222,
+        "h": 222
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 222,
+        "h": 222
+      },
+      "sourceSize": {
+        "w": 222,
+        "h": 222
+      }
+    },
+    "tap-tnt4.png": {
+      "frame": {
+        "x": 225,
+        "y": 225,
+        "w": 222,
+        "h": 222
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 222,
+        "h": 222
+      },
+      "sourceSize": {
+        "w": 222,
+        "h": 222
+      }
+    },
+    "tap-tnt5.png": {
+      "frame": {
+        "x": 449,
+        "y": 1,
+        "w": 222,
+        "h": 222
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 222,
+        "h": 222
+      },
+      "sourceSize": {
+        "w": 222,
+        "h": 222
+      }
+    },
+    "tap-tnt6.png": {
+      "frame": {
+        "x": 449,
+        "y": 225,
+        "w": 222,
+        "h": 222
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 222,
+        "h": 222
+      },
+      "sourceSize": {
+        "w": 222,
+        "h": 222
+      }
+    },
+    "tap-tnt7.png": {
+      "frame": {
+        "x": 1,
+        "y": 449,
+        "w": 222,
+        "h": 222
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 222,
+        "h": 222
+      },
+      "sourceSize": {
+        "w": 222,
+        "h": 222
+      }
+    },
+    "tap-tnt8.png": {
+      "frame": {
+        "x": 225,
+        "y": 449,
+        "w": 222,
+        "h": 222
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 222,
+        "h": 222
+      },
+      "sourceSize": {
+        "w": 222,
+        "h": 222
+      }
+    }
+  },
+  "animations": {
+    "default": [
+      "tap-tnt1.png",
+      "tap-tnt2.png",
+      "tap-tnt3.png",
+      "tap-tnt4.png",
+      "tap-tnt5.png",
+      "tap-tnt6.png",
+      "tap-tnt7.png",
+      "tap-tnt8.png"
+    ]
+  },
+  "meta": {
+    "app": "http://www.codeandweb.com/texturepacker",
+    "version": "1.0",
+    "image": "tap-tnt.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 672,
+      "h": 672
+    },
+    "scale": "1"
+  }
+}
