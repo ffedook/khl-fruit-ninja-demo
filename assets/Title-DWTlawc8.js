@@ -1,1 +1,0 @@
-import{j as o}from"./index-CP7p_oG1.js";import{c as e}from"./index-BhoP6lL1.js";const i="_title_1xaom_1",r={title:i},c=({className:t,children:s})=>o.jsx("div",{className:e(r.title,t),children:s});export{c as T};
