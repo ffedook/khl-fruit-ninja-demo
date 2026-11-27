@@ -1,4 +1,4 @@
-import{u as W,a as ft,f as mt,g as dt,n as K,w as ht}from"./index-CF2AqMMM.js";import{e as pt,c as C}from"./BitmapFontManager-Co2qdOTe.js";const T=Object.create(null),X=Object.create(null);function V(o,t){let e=X[o];return e===void 0&&(T[t]===void 0&&(T[t]=1),X[o]=e=T[t]++),e}let M;function gt(){if(!M){M="mediump";const o=pt();o&&o.getShaderPrecisionFormat&&(M=o.getShaderPrecisionFormat(o.FRAGMENT_SHADER,o.HIGH_FLOAT).precision?"highp":"mediump")}return M}function xt(o,t,e){return t?o:e?(o=o.replace("out vec4 finalColor;",""),`
+import{u as W,a as ft,f as mt,g as dt,n as K,w as ht}from"./index-BhoP6lL1.js";import{d as pt,c as C}from"./BitmapFontManager-DrGJlEu3.js";const T=Object.create(null),X=Object.create(null);function V(o,t){let e=X[o];return e===void 0&&(T[t]===void 0&&(T[t]=1),X[o]=e=T[t]++),e}let M;function gt(){if(!M){M="mediump";const o=pt();o&&o.getShaderPrecisionFormat&&(M=o.getShaderPrecisionFormat(o.FRAGMENT_SHADER,o.HIGH_FLOAT).precision?"highp":"mediump")}return M}function xt(o,t,e){return t?o:e?(o=o.replace("out vec4 finalColor;",""),`
         
         #ifdef GL_ES // This checks if it is WebGL1
         #define in varying
